@@ -1,0 +1,9 @@
+result=[]
+print()
+numbers=[1,2,3,4,5]
+print(numbers)
+triples=[1,2,3]*3
+print(triples)
+rev=[100,200,300,400,500]
+rev=rev[::-1]
+print(rev,"\n")
